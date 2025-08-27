@@ -1,0 +1,245 @@
+/* Estilos Gerais do Corpo */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Cabeçalho */
+.main-header {
+    background-color: #1a1a2e;
+    color: #e94560;
+    text-align: center;
+    padding: 2rem 0;
+    border-bottom: 5px solid #533483;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.main-header p {
+    margin: 0.5rem 0 0;
+    font-size: 1rem;
+    color: #c7c7c7;
+}
+
+/* Menu de Navegação */
+.main-menu {
+    background-color: #2e2a4a;
+    padding: 0.8rem 0;
+}
+
+.main-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.main-menu li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.main-menu li a:hover {
+    background-color: #533483;
+    transform: translateY(-2px);
+}
+
+/* Layout do Conteúdo */
+.content-wrapper {
+    display: flex;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    gap: 2rem;
+}
+
+/* Área de Conteúdo Principal */
+.main-content {
+    flex: 3;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.article-display h2 {
+    color: #1a1a2e;
+    margin-top: 0;
+}
+
+/* Barra Lateral */
+.sidebar {
+    flex: 1;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h3 {
+    color: #533483;
+    border-bottom: 2px solid #e94560;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li a {
+    text-decoration: none;
+    color: #1a1a2e;
+    display: block;
+    padding: 0.6rem 0;
+    transition: color 0.2s ease;
+}
+
+.sidebar li a:hover {
+    color: #e94560;
+}
+
+/* Formulário de Assinatura */
+.subscriber-form {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.subscriber-form h3 {
+    margin-top: 0;
+    color: #1a1a2e;
+}
+
+.subscriber-form input {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; /* Inclui padding e borda na largura total */
+}
+
+.subscriber-form button {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #e94560;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.subscriber-form button:hover {
+    background-color: #c03348;
+}
+
+/* Rodapé */
+.main-footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #1a1a2e;
+    color: #c7c7c7;
+    margin-top: 2rem;
+}
+
+/* Estilos para a página de contato */
+.contact-form {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h2 {
+    color: #1a1a2e;
+    border-bottom: 2px solid #533483;
+    padding-bottom: 0.5rem;
+}
+
+.contact-form label,
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-form label {
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-top: 0.5rem;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #533483;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 1.5rem;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #3b255c;
+}
+
+/* Responsividade para telas menores (celular) */
+@media (max-width: 768px) {
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    .main-menu ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .main-menu li {
+        width: 100%;
+    }
+
+    .main-menu li a {
+        padding: 0.8rem 1rem;
+        text-align: center;
+    }
+
+    .sidebar {
+        margin-top: 2rem;
+    }
+}

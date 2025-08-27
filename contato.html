@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Jornal Diário</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>Jornal - O Diário</h1>
+    </header>
+
+    <nav class="main-menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+    
+    <main class="contact-form">
+        <h2>Fale Conosco</h2>
+        <p>Preencha o formulário abaixo para enviar sua mensagem.</p>
+        <form action="#" method="POST">
+            <label for="contact-name">Nome:</label>
+            <input type="text" id="contact-name" name="name" required>
+            
+            <label for="contact-email">Email:</label>
+            <input type="email" id="contact-email" name="email" required>
+            
+            <label for="contact-subject">Assunto:</label>
+            <input type="text" id="contact-subject" name="subject" required>
+            
+            <label for="contact-message">Mensagem:</label>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
+            
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Jornal Diário. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

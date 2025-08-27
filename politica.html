@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornal Diário - Últimas Notícias</title>
+    <!-- Inclui o arquivo de estilo CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-article.css">
+</head>
+<body>
+
+    <!-- Cabeçalho Principal -->
+    <header class="main-header">
+        <h1>Jornal - O Diário</h1>
+        <p>A sua fonte de notícias atualizadas.</p>
+    </header>
+
+    <!-- Menu de Navegação Superior -->
+    <nav class="main-menu">
+        <ul>
+            <!-- Os links usam 'data-topic' para o JavaScript identificar o assunto -->
+            <li><a href="politica.html">Política</a></li>
+            <li><a href="economia.html">Economia</a></li>
+            <li><a href="esportes.html">Esportes</a></li>
+            <li><a href="tecnologia.html">Tecnologia</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Estrutura Principal de Conteúdo -->
+    <div class="content-wrapper">
+        <!-- Área Central para exibir os artigos -->
+        <main class="main-content">
+
+<h2>Política</h2>
+<div class="news-card-container">
+    <div class="news-card">
+        <div class="card-content">
+           <img src="img/im001.jpg" alt="Imagem da notícia 1">
+           <h3>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+           <p>Lorem Ipsum é simplesmente uma simulação de texto da indústria tipográfica e de impressos, e vem sendo utilizado desde o século XVI, quando um impressor desconhecido pegou uma bandeja de tipos e os embaralhou para fazer um livro de modelos de tipos.</p>
+           <a href="articles/artigo-politica-1.html">Leia a matéria completa</a>
+       </div>
+    </div>
+    
+    <div class="news-card">
+        <div class="card-content">
+           <img src="img/im005.jpg" alt="Imagem da notícia 1">
+           <h3>Integer a sem suscipit, lacinia est nec, sollicitudin mauris.</h3>
+           <p>Nullam dui ante, ultrices eget augue vitae, efficitur laoreet sem. Pellentesque sed ligula arcu. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+           <a href="articles/artigo-politica-2.html">Leia a matéria completa</a>
+       </div>
+    </div>
+    
+    <div class="news-card">
+        <div class="card-content">
+           <img src="img/im006.jpg" alt="Imagem da notícia 1">
+           <h3>Nullam porta massa vel eros imperdiet ultrices.</h3>
+           <p>Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus nec consectetur orci.</p>
+           <a href="articles/artigo-politica-3.html">Leia a matéria completa</a>
+       </div>
+    </div>
+</div>
+
+        </main>
+        
+        <!-- Menu Lateral de Artigos -->
+        <aside class="sidebar">
+            <h3>Artigos por Assunto</h3>
+            <ul id="article-list">
+                <!-- Os links dos artigos serão inseridos aqui pelo JavaScript -->
+            </ul>
+        </aside>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <p>&copy; 2025 Jornal - O Diário. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Inclui o arquivo JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

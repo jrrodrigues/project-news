@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornal - O Diário - Últimas Notícias</title>
+    <!-- Inclui o arquivo de estilo CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-article.css">
+</head>
+<body>
+
+    <!-- Cabeçalho Principal -->
+    <header class="main-header">
+        <h1>Jornal - O Diário</h1>
+        <p>A sua fonte de notícias atualizadas.</p>
+    </header>
+
+    <!-- Menu de Navegação Superior -->
+    <nav class="main-menu">
+        <ul>
+            <!-- Os links usam 'data-topic' para o JavaScript identificar o assunto -->
+            <li><a href="politica.html">Política</a></li>
+            <li><a href="economia.html">Economia</a></li>
+            <li><a href="esportes.html">Esportes</a></li>
+            <li><a href="tecnologia.html">Tecnologia</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Estrutura Principal de Conteúdo -->
+    <div class="content-wrapper">
+        <!-- Área Central para exibir os artigos -->
+        <main class="main-content">
+
+<h2>Tecnologia</h2>
+<div class="news-card-container">
+    <div class="news-card">
+        <img src="img/im004.jpg" alt="Imagem da tecnologia 1">
+        <div class="card-content">
+            <h3>Integer tristique tortor ut velit efficitur, sit amet ultrices risus consectetur.</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris efficitur massa in erat porttitor faucibus. Cras venenatis sapien maximus, sollicitudin sapien et, semper ipsum. In mollis urna sit amet odio eleifend posuere.</p>
+            <a href="articles/artigo-tecnologia-1.html">Leia a matéria completa</a>
+        </div>
+    </div>
+    
+    <div class="news-card">
+        <img src="img/im011.jpg" alt="Imagem da tecnologia 2">
+        <div class="card-content">
+            <h3>Quisque sit amet diam sed quam sollicitudin congue non et sem.</h3>
+            <p>Sed at odio porttitor, ultricies libero vitae, venenatis eros. In mollis urna sit amet odio eleifend posuere.</p>
+            <a href="articles/artigo-tecnologia-2.html">Leia a matéria completa</a>
+        </div>
+    </div>
+    
+    <div class="news-card">
+        <img src="img/im012.jpg" alt="Imagem da notícia 3">
+        <div class="card-content">            
+            <h3>Proin efficitur est ac lacinia sollicitudin.</h3>
+            <p>Proin ullamcorper nibh sed nulla tincidunt tincidunt. Sed at odio porttitor, ultricies libero vitae, venenatis eros.</p>
+            <a href="articles/artigo-tecnologia-3.html">Leia a matéria completa</a>
+        </div>
+    </div>
+</div>
+
+        </main>
+        
+        <!-- Menu Lateral de Artigos -->
+        <aside class="sidebar">
+            <h3>Artigos por Assunto</h3>
+            <ul id="article-list">
+                <!-- Os links dos artigos serão inseridos aqui pelo JavaScript -->
+            </ul>
+        </aside>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <p>&copy; 2025 Jornal - O Diário. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Inclui o arquivo JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

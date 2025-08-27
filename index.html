@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornal Diário - Últimas Notícias</title>
+    <!-- Inclui o arquivo de estilo CSS -->
+    <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/style-article.css">
+</head>
+<body>
+
+    <!-- Cabeçalho Principal -->
+    <header class="main-header">
+        <h1>Jornal - O Diário</h1>
+        <p>A sua fonte de notícias atualizadas.</p>
+    </header>
+
+    <!-- Menu de Navegação Superior -->
+    <nav class="main-menu">
+        <ul>
+            <!-- Os links usam 'data-topic' para o JavaScript identificar o assunto -->
+<!--
+            <li><a href="#" data-topic="politica">Política</a></li>
+            <li><a href="#" data-topic="economia">Economia</a></li>
+            <li><a href="#" data-topic="esportes">Esportes</a></li>
+            <li><a href="#" data-topic="tecnologia">Tecnologia</a></li>
+-->
+            <li><a href="politica.html">Política</a></li>
+            <li><a href="economia.html">Economia</a></li>
+            <li><a href="esportes.html">Esportes</a></li>
+            <li><a href="tecnologia.html">Tecnologia</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Estrutura Principal de Conteúdo -->
+    <div class="content-wrapper">
+        <!-- Área Central para exibir os artigos -->
+        <main class="main-content">
+
+            <article class="article-display">
+                <h2>Bem-vindo!</h2>
+                <p>Selecione uma categoria no menu acima para ler os artigos mais recentes.</p>
+            </article>
+
+
+		<h2>Destaques</h2>
+		<div class="news-card-container">
+		    <div class="news-card">
+		        <img src="img/im001.jpg" alt="Imagem da notícia 1">
+		        <div class="card-content">
+		            <h3>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+		            <p>Lorem Ipsum é simplesmente uma simulação de texto da indústria tipográfica e de impressos, e vem sendo utilizado desde o século XVI, 
+				quando um impressor desconhecido pegou uma bandeja de tipos e os embaralhou para fazer um livro de modelos de tipos.</p>
+		            <a href="articles/artigo-politica-1.html">Leia a matéria completa</a>
+		        </div>
+		    </div>
+    
+		    <div class="news-card">
+		        <img src="img/im002.jpg" alt="Imagem da notícia 2">
+		        <div class="card-content">
+		            <h3>Proin efficitur felis quis blandit convallis.</h3>
+		            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In tempor, arcu non elementum imperdiet, diam dolor dapibus ex, sit amet sollicitudin ex elit id felis.</p>
+		            <a href="articles/artigo-economia-1.html">Leia a matéria completa</a>
+		        </div>
+		    </div>
+    
+		    <div class="news-card">
+		        <img src="img/im003.jpg" alt="Imagem da notícia 3">
+		        <div class="card-content">
+		            <h3>Vestibulum ac dui non purus pellentesque accumsan id a nisl.</h3>
+		            <p>Etiam vitae lobortis elit. Etiam ut justo vitae justo condimentum varius. Aliquam tristique ornare metus non pharetra.</p>
+		            <a href="articles/artigo-esportes-1.html">Leia a matéria completa</a>
+		        </div>
+		    </div>
+
+		    <div class="news-card">
+		        <img src="img/im004.jpg" alt="Imagem da notícia 3">
+		        <div class="card-content">
+		            <h3>Integer tristique tortor ut velit efficitur, sit amet ultrices risus consectetur.</h3>
+		            <p>Praesent rhoncus elementum iaculis. Aliquam efficitur pellentesque tellus, cursus lobortis lacus efficitur a. Aliquam tincidunt diam dolor, quis posuere libero fermentum id.</p>
+		            <a href="articles/artigo-tecnologia-1.html">Leia a matéria completa</a>
+		        </div>
+		    </div>
+
+		</div>
+
+        </main>
+        
+        <!-- Menu Lateral de Artigos -->
+        <aside class="sidebar">
+            <h3>Artigos por Assunto</h3>
+            <ul id="article-list">
+                <!-- Os links dos artigos serão inseridos aqui pelo JavaScript -->
+            </ul>
+        </aside>
+    </div>
+
+
+    <!-- Estrutura Principal de Conteúdo -->
+    <div class="content-wrapper">
+
+        <!-- Área Central para exibir os artigos -->
+        <main class="main-content">
+
+            
+            <!-- Formulário de cadastro de assinantes -->
+            <div class="subscriber-form">
+                <h3>Assine nossa Newsletter</h3>
+                <form id="subscriber-form-element">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <button type="submit">Cadastrar</button>
+                </form>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <p>&copy; 2025 Jornal - O Diário. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Inclui o arquivo JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

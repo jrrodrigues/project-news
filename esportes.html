@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornal Diário - Últimas Notícias</title>
+    <!-- Inclui o arquivo de estilo CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-article.css">
+</head>
+<body>
+
+    <!-- Cabeçalho Principal -->
+    <header class="main-header">
+        <h1>Jornal - O Diário</h1>
+        <p>A sua fonte de notícias atualizadas.</p>
+    </header>
+
+    <!-- Menu de Navegação Superior -->
+    <nav class="main-menu">
+        <ul>
+            <!-- Os links usam 'data-topic' para o JavaScript identificar o assunto -->
+            <li><a href="politica.html">Política</a></li>
+            <li><a href="economia.html">Economia</a></li>
+            <li><a href="esportes.html">Esportes</a></li>
+            <li><a href="tecnologia.html">Tecnologia</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Estrutura Principal de Conteúdo -->
+    <div class="content-wrapper">
+        <!-- Área Central para exibir os artigos -->
+        <main class="main-content">
+
+<h2>Esportes</h2>
+<div class="news-card-container">
+    <div class="news-card">
+        <img src="img/im003.jpg" alt="Imagem da notícia 1">
+        <div class="card-content"> 	    
+            <h3>Vestibulum ac dui non purus pellentesque accumsan id a nisl.</h3>
+            <p>Etiam vitae lobortis elit. Etiam ut justo vitae justo condimentum varius. Aliquam tristique ornare metus non pharetra.</p>
+            <a href="articles/artigo-esportes-1.html">Leia a matéria completa</a>
+        </div>
+    </div>
+    
+    <div class="news-card">
+        <img src="img/im009.jpg" alt="Imagem da notícia 1">
+        <div class="card-content">
+            <h3>Suspendisse fermentum felis sed dolor convallis aliquam.</h3>
+            <p>Pellentesque auctor aliquam odio, nec tristique sem venenatis ac. Donec vulputate enim id eros posuere, vitae convallis purus semper.</p>
+            <a href="articles/artigo-esportes-2.html">Leia a matéria completa</a>
+        </div>
+    </div>
+    
+    <div class="news-card">
+        <img src="img/im010.jpg" alt="Imagem da notícia 1">
+        <div class="card-content">
+            <h3>In pharetra nunc fermentum, lobortis nunc a, condimentum erat.</h3>
+            <p>Aenean lobortis semper dictum. Pellentesque auctor aliquam odio, nec tristique sem venenatis ac.</p>
+            <a href="articles/artigo-esportes-3.html">Leia a matéria completa</a>
+        </div>
+    </div>
+</div>
+
+        </main>
+        
+        <!-- Menu Lateral de Artigos -->
+        <aside class="sidebar">
+            <h3>Artigos por Assunto</h3>
+            <ul id="article-list">
+                <!-- Os links dos artigos serão inseridos aqui pelo JavaScript -->
+            </ul>
+        </aside>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <p>&copy; 2025 Jornal - O Diário. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Inclui o arquivo JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
